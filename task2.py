@@ -8,6 +8,9 @@ def compute_breathing_rate(signal, fs = 40):
     for i in range(1, len(signal) - 1):
         if signal[i] > signal[i - 1] and signal[i] > signal[i + 1]:
             peaks.append(i)
+
+
+
             
     # Check whether at least two peaks were detected
     if len(peaks) < 2:
